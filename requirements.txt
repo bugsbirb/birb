@@ -11,7 +11,7 @@ fuzzywuzzy
 fastapi
 uvicorn
 memory_profiler 
-sentry-sdk>=2.44.0
+sentry-sdk>=2.44.0,<3
 aioboto3
 pillow
 ffmpeg-python
